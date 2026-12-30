@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Robot or human?</title></head><body>
+<div id="px-captcha" style="margin:60px;padding:30px;border:1px solid #888">
+  <p>Fake CAPTCHA for Agent Vault end-to-end testing.</p>
+  <button id="verify" role="button" style="font-size:22px;padding:15px">I'm not a robot</button>
+</div>
+<script>
+document.getElementById('verify').onclick = () => {
+  document.getElementById('px-captcha').remove();
+  document.title = 'Account';
+  const p = document.createElement('p'); p.textContent = 'Account dashboard ready'; document.body.appendChild(p);
+};
+</script></body></html>
